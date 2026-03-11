@@ -11,6 +11,7 @@ node_modules
 .tscache
 
 # 编辑器配置
+.vscode
 .idea
 
 # 系统文件
