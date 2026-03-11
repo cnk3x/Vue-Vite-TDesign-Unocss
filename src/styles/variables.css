@@ -1,0 +1,11 @@
+:root {
+    --color-primary: hsl(191, 50%, 90%);
+    --color-secondary: hsl(191, 50%, 10%);
+    --color-tertiary: hsl(251, 80%, 20%);
+}
+
+:root[class='dark'] {
+    --color-primary: hsl(191, 50%, 10%);
+    --color-secondary: hsl(191, 50%, 90%);
+    --color-tertiary: hsl(251, 80%, 80%);
+}
